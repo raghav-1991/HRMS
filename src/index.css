@@ -1,0 +1,22 @@
+/* ✅ 1. Import Google Font FIRST (before Tailwind) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+/* ✅ 2. Import Tailwind core AFTER that */
+@import "tailwindcss";
+
+/* ✅ 3. Your custom CSS rules */
+body {
+  font-family: 'Inter', sans-serif !important;
+  background-color: #f3f4f6; /* same as bg-gray-100 */
+  margin: 0;
+  padding: 0;
+}
+
+/* 🔒 Hide scrollbar but keep scrolling */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none;    /* Firefox */
+}
